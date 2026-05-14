@@ -23,10 +23,3 @@ A simple and responsive Weather Application built using HTML, CSS, and JavaScrip
 
 ---
 
-##  Project Structure
-
-weather-app/
-│── index.html
-│── style.css
-│── script.js
-│── images/Open index.html in your browser
